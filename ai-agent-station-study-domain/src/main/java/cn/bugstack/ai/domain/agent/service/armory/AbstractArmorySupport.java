@@ -35,6 +35,14 @@ public abstract class AbstractArmorySupport extends AbstractMultiThreadStrategyR
         //  缺省
     }
 
+    protected String beanName(String beanId){
+        return null;
+    }
+
+    protected String dataName(){
+        return null;
+    }
+
     /**
      * 运行时动态通用注册Bean对象方法
      * @param beanName  Bean名称

@@ -1,5 +1,6 @@
 package cn.bugstack.ai.domain.agent.model.entity;
 
+import cn.bugstack.ai.domain.agent.model.valobj.AiAgentEnumVO;
 import lombok.AllArgsConstructor;
 import lombok.Builder;
 import lombok.Data;
@@ -21,4 +22,8 @@ public class ArmoryCommandEntity {
      * 命令索引（apiId、clientId、modelId）
      */
     private List<String> commandIdList;
+
+    public String getLoadDataStrategy(){
+        return AiAgentEnumVO.getByCode(commandType).getLoadDataStrategy();
+    }
 }

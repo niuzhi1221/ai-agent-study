@@ -46,6 +46,10 @@ public class DefaultArmoryStrategyFactory {
         public <T> T getValue(String key) {
             return (T) dataObjects.get(key);
         }
+
+        public void getB() {
+
+        }
     }
 
 }

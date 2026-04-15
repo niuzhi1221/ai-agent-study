@@ -5,6 +5,8 @@ import lombok.Builder;
 import lombok.Data;
 import lombok.NoArgsConstructor;
 
+import java.util.List;
+
 /**
  * 聊天模型配置，值对象
  * @author xiaofuge bugstack.cn @小傅哥
@@ -35,5 +37,11 @@ public class AiClientModelVO {
      * 模型类型：openai、deepseek、claude
      */
     private String modelType;
+
+    /**
+     * 关联的mcp工具id
+     */
+    private List<String> toolMcpIds;
+
 
 }
